@@ -134,7 +134,7 @@ All routes except auth, merge entry and health require `Authorization: Bearer <J
 
 ## Running locally
 
-Prerequisites: **Node 18+**.
+Prerequisites: **Node 20.19+ or 22.12+** (the Vite 8 client requires it; the server alone runs on Node 18+).
 
 ```bash
 # 1. API (http://localhost:3016)
